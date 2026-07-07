@@ -1,4 +1,4 @@
-# MuGBRModel
+# Predicting Brake Friction (μ) with Histogram Gradient Boosting
 
 Data-driven prediction of the friction coefficient (μ) in a truck disc brake, using gradient boosting regression on dynamometer measurements.
 
