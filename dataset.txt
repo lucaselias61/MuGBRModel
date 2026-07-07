@@ -1,0 +1,1 @@
+rotor_speed_rpm,brake_pressure_bar,normal_force_kN,pad_temperature_C,rotor_temperature_C,friction_coefficient
